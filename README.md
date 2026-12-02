@@ -10,6 +10,8 @@ index.html               dashboard principal
 actividad.html           vista de cada actividad (mapa + datos segundo a segundo)
 plan.html                plan hacia la Maratón de Lima (23 may 2027): semana actual, volumen, fases, zonas y fuentes
 dia.html                 vista de cada día (FC 24 h, estrés, Body Battery, sueño por fases, HRV, respiración)
+gimnasio.html            registro del gimnasio: peso (lb) y repeticiones por máquina, progreso e historial
+img/gimnasio/            fotos de las máquinas (<id>.webp y <id>-mini.webp)
 raw/fit/<id>.fit         archivos .FIT originales tal como salen del reloj (fuente de verdad)
 raw/actividades/<id>.json  resumen de cada actividad según Garmin Connect (nombre, tipo, etc.)
 raw/dias/AAAA-MM-DD/     respuesta cruda de Garmin por día: FC continua, estrés, Body Battery,
@@ -24,6 +26,7 @@ data/
   predicciones.csv       tiempos predichos por Garmin
   consejo.json           recomendación del día
   meta.json              fecha de la última actualización
+  gimnasio.json          series del gimnasio (fecha, máquina, lb, repeticiones); lo escribe gimnasio.html
   analisis/<id>.json     análisis del entrenador de cada carrera (lo escribe Claude)
   tendencia.json         evolución a largo plazo (lo escribe Claude en cada revisión del plan)
   plan/plan.json         plan de maratón semana a semana (lo revisa Claude solo en las fechas de revisión)

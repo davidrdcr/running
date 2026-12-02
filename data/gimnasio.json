@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "ejercicios": [
+    {"id":"abductora","nombre":"Abductora","img":"img/gimnasio/abductora.webp","mini":"img/gimnasio/abductora-mini.webp","paso":10,"mod":0},
+    {"id":"curl-femoral","nombre":"Curl femoral horizontal","img":"img/gimnasio/curl-femoral.webp","mini":"img/gimnasio/curl-femoral-mini.webp","paso":10,"mod":0},
+    {"id":"remo","nombre":"Remo","img":"img/gimnasio/remo.webp","mini":"img/gimnasio/remo-mini.webp","paso":10,"mod":0},
+    {"id":"pantorrilla","nombre":"Pantorrilla horizontal","img":"img/gimnasio/pantorrilla.webp","mini":"img/gimnasio/pantorrilla-mini.webp","paso":10,"mod":0},
+    {"id":"extension-piernas","nombre":"Extensión de piernas","img":"img/gimnasio/extension-piernas.webp","mini":"img/gimnasio/extension-piernas-mini.webp","paso":10,"mod":0},
+    {"id":"prensa-pecho","nombre":"Prensa de pecho","img":"img/gimnasio/prensa-pecho.webp","mini":"img/gimnasio/prensa-pecho-mini.webp","paso":10,"mod":0},
+    {"id":"prensa-pierna","nombre":"Prensa de pierna","img":"img/gimnasio/prensa-pierna.webp","mini":"img/gimnasio/prensa-pierna-mini.webp","paso":10,"mod":0}
+  ],
+  "series": [],
+  "borrados": []
+}
